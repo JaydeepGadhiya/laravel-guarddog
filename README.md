@@ -10,6 +10,11 @@
 [![License](https://img.shields.io/packagist/l/jaydeep/laravel-guarddog.svg?style=flat-square)](LICENSE.md)
 [![GitHub Stars](https://img.shields.io/github/stars/JaydeepGadhiya/laravel-guarddog?style=flat-square)](https://github.com/JaydeepGadhiya/laravel-guarddog/stargazers)
 
+[![Gumroad Store](https://img.shields.io/badge/Gumroad-Visit_Store-36A9AE?style=flat-square&logo=gumroad&logoColor=white)](https://jaydeepgadhiya.gumroad.com)
+[![Gumroad Products](https://img.shields.io/badge/Gumroad-My_Products-36A9AE?style=flat-square&logo=gumroad&logoColor=white)](https://jaydeepgadhiya.gumroad.com)
+[![Follow on Gumroad](https://img.shields.io/badge/Follow-Gumroad-36A9AE?style=flat-square&logo=gumroad&logoColor=white)](https://jaydeepgadhiya.gumroad.com)
+
+
 **Scan your Laravel app in seconds. Catch SQL injection, missing auth middleware, exposed secrets, and more — before they hit production.**
 
 ⭐ Star the repository if GuardDog helps secure your Laravel apps.
